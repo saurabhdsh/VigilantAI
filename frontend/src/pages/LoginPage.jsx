@@ -36,6 +36,17 @@ export function LoginPage() {
 
   return (
     <div className="relative flex min-h-full flex-col items-center justify-center bg-cx-void bg-mesh-radial p-6">
+      <a
+        href="/"
+        className="absolute left-5 top-5 z-10 sm:left-8 sm:top-8"
+        aria-label="TCS"
+      >
+        <img
+          src="/TCS-logo-white.svg"
+          alt="TCS"
+          className="h-9 w-auto sm:h-11"
+        />
+      </a>
       <div className="pointer-events-none absolute inset-0 bg-grid-faint bg-[length:56px_56px] opacity-40" />
       <div className="relative w-full max-w-md">
         <div className="mb-8 flex flex-col items-center text-center">
