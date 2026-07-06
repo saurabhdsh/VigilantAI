@@ -1,0 +1,32 @@
+---
+description: Paths and patterns excluded from AI context
+alwaysApply: true
+---
+
+# Excluded Context
+
+Never read or include in prompts:
+
+- `frontend/node_modules`
+- `backend/vigilant_platform/api/routes/__pycache__`
+- `frontend/dist`
+- `backend/vigilant_platform/api/routes`
+- `logs`
+- `coverage`
+- `*.log`
+- `*.min.js`
+- `package-lock.json`
+- `.env`
+- `.env.example`
+- `backend/.env`
+- `backend/.env.example`
+- `frontend/.env.example`
+
+## Sensitive (Critical)
+- .env
+- .env.example
+- backend/.env
+- backend/.env.example
+- frontend/.env.example
+
+If a task appears to require excluded content, ask the user for a minimal excerpt instead.

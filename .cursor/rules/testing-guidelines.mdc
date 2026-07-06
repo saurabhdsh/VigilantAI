@@ -1,0 +1,13 @@
+---
+description: Testing guidelines
+globs: **/backend/tests/__pycache__/**, **/backend/tests/**
+---
+
+# Testing Guidelines
+
+Test directories: backend/tests/__pycache__, backend/tests
+
+- Add tests only when requested or when fixing regressions
+- Prefer testing real behavior over implementation details
+- Use existing test utilities and fixtures
+- Keep test data small — avoid loading production logs or large fixtures into context

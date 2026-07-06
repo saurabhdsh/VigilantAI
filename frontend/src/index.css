@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply h-full min-h-0 antialiased;
+  }
+
+  body {
+    @apply bg-cx-void text-cx-fg font-sans text-[13px] leading-relaxed;
+  }
+
+  ::selection {
+    @apply bg-cx-accent/25 text-cx-fg;
+  }
+}
+
+/* Thin scrollbar — main scroll regions */
+.scroll-cx {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.25) transparent;
+}
+
+.scroll-cx::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scroll-cx::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scroll-cx::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-cx-borderStrong/40;
+}
+
+.scroll-cx::-webkit-scrollbar-thumb:hover {
+  @apply bg-cx-fgDim/35;
+}
+
+@layer utilities {
+  .focus-ring {
+    @apply outline-none ring-2 ring-cx-accent/30 ring-offset-2 ring-offset-cx-void;
+  }
+}
