@@ -44,7 +44,7 @@ export function LoginPage() {
         <img
           src="/TCS-logo-white.svg"
           alt="TCS"
-          className="h-9 w-auto sm:h-11"
+          className="h-auto w-44 sm:w-52 md:w-60"
         />
       </a>
       <div className="pointer-events-none absolute inset-0 bg-grid-faint bg-[length:56px_56px] opacity-40" />
